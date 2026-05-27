@@ -1,0 +1,13 @@
+{"filmes": [
+    {
+      "id": 1,
+      "titulo": "Batman Begins",
+      "ano": 2005,
+      "categoria": "Ação",
+      "img": "https://tse4.mm.bing.net/th/id/OIP.ZBeOiIRmCnmfDWawMSmasgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "sinopse": "Batman Begins acompanha Bruce Wayne após a morte dos pais. Consumido pela dor e pela vontade de combater o crime em Gotham City, ele viaja pelo mundo aprendendo técnicas de luta e investigação. Ao retornar, assume a identidade de Batman para enfrentar criminosos e impedir os planos do vilão Espantalho e da organização Liga das Sombras."
+
+
+    }
+     ]
+}
